@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "shardbound",
+  "version": "1.0.0",
+  "name": "Shardbound",
+  "description": "Elemental shards with abilities and stealable energy.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.shardbound.Shardbound"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
